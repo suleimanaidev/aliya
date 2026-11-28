@@ -10,5 +10,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-# Replace aliyataniyasalon.com with the real domain
-Sitemap: https://aliyataniyasalon.com/sitemap.xml
+# Domain: aliyaaniyasalon.vercel.app
+Sitemap: https://aliyaaniyasalon.vercel.app/sitemap.xml

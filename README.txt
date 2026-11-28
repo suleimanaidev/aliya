@@ -3,7 +3,7 @@ ALIYA TANIYA SALON - WEBSITE (production build)
 Upload everything in this folder to the root of the hosting (Netlify, Vercel, cPanel...).
 
 BEFORE GOING LIVE
-1. Domain is set to aliyataniyasalon.com. If you use a different domain, update it in: index.html (canonical, og:url, og:image, twitter:image, JSON-LD), robots.txt, sitemap.xml.
+1. Domain is set to aliyaaniyasalon.vercel.app. If you use a different domain, update it in: index.html (canonical, og:url, og:image, twitter:image, JSON-LD), robots.txt, sitemap.xml.
 2. In index.html find CONFIG (bottom script) and set: whatsapp (e.g. 923001234567), instagram, facebook.
 3. Add real phone number and social links to the JSON-LD (telephone, sameAs) once available.
 
